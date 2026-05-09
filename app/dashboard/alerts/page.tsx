@@ -5,10 +5,22 @@ import { Bell, AlertTriangle, CheckCircle2, Clock } from 'lucide-react';
 import { PageHeader } from '@/components/layout';
 import { Card, Button } from '@/components/ui';
 
+type SeverityType = 'critical' | 'warning' | 'resolved';
+
 export default function AlertsPage() {
   const [filter, setFilter] = useState<'all' | 'critical' | 'warning' | 'resolved'>('all');
 
-  const alerts = [
+  
+
+const alerts: {
+  id: string;
+  title: string;
+  description: string;
+  severity: SeverityType;
+  timestamp: string;
+  campaign: string;
+}[] = [
+
     {
       id: '1',
       title: 'CPM Rising Rapidly',

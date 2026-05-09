@@ -3,7 +3,7 @@
 import React from 'react';
 import { Download, FileText, TrendingUp, BarChart3 } from 'lucide-react';
 import { PageHeader } from '@/components/layout';
-import { Card, Button } from '@/components/ui';
+import { Card, Button, ProgressBar } from '@/components/ui';
 
 export default function ReportsPage() {
   const reports = [
