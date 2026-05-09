@@ -2,8 +2,8 @@
 
 import React from 'react';
 import { Plus, Download } from 'lucide-react';
-import { PageHeader, Button } from '@/components/layout';
-import { Card } from '@/components/ui';
+import { PageHeader } from '@/components/layout';
+import { Card, Button } from '@/components/ui';
 import { CampaignFilters, CampaignTable } from '@/components/campaigns';
 
 export default function CampaignsPage() {

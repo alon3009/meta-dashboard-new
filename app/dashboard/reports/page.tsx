@@ -2,8 +2,8 @@
 
 import React from 'react';
 import { Download, FileText, TrendingUp, BarChart3 } from 'lucide-react';
-import { PageHeader, Button } from '@/components/layout';
-import { Card, ProgressBar } from '@/components/ui';
+import { PageHeader } from '@/components/layout';
+import { Card, Button } from '@/components/ui';
 
 export default function ReportsPage() {
   const reports = [

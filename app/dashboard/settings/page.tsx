@@ -14,8 +14,8 @@ import {
   Users,
   Check,
 } from 'lucide-react';
-import { PageHeader, Button } from '@/components/layout';
-import { Card } from '@/components/ui';
+import { PageHeader } from '@/components/layout';
+import { Card, Button } from '@/components/ui';
 
 export default function SettingsPage() {
   const [email, setEmail] = useState('sarah@metaads.ai');

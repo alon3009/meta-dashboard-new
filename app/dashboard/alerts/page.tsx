@@ -2,8 +2,8 @@
 
 import React, { useState } from 'react';
 import { Bell, AlertTriangle, CheckCircle2, Clock } from 'lucide-react';
-import { PageHeader, Button } from '@/components/layout';
-import { Card } from '@/components/ui';
+import { PageHeader } from '@/components/layout';
+import { Card, Button } from '@/components/ui';
 
 export default function AlertsPage() {
   const [filter, setFilter] = useState<'all' | 'critical' | 'warning' | 'resolved'>('all');
