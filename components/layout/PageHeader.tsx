@@ -8,12 +8,16 @@ interface PageHeaderProps {
 
 export function PageHeader({ title, subtitle, children }: PageHeaderProps) {
   return (
-    <div className="flex items-center justify-between mb-8">
-      <div>
-        <h1 className="text-4xl font-black text-white mb-2">{title}</h1>
-        {subtitle && <p className="text-zinc-400">{subtitle}</p>}
+    <div className="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-4 sm:gap-6 mb-6 lg:mb-8">
+      <div className="flex-1">
+        <h1 className="text-3xl lg:text-4xl font-bold text-white mb-2 tracking-tight">
+          {title}
+        </h1>
+        {subtitle && (
+          <p className="text-sm lg:text-base text-zinc-400">{subtitle}</p>
+        )}
       </div>
-      {children}
+      {children && <div className="flex flex-wrap gap-2 lg:gap-3">{children}</div>}
     </div>
   );
 }

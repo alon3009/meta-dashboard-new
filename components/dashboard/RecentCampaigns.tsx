@@ -41,30 +41,34 @@ const campaignsData: Campaign[] = [
 
 export function RecentCampaigns() {
   return (
-    <div className="group relative overflow-hidden rounded-3xl bg-gradient-to-br from-zinc-900/60 to-zinc-950/60 border border-green-500/20 p-6 backdrop-blur-xl hover:border-green-500/40 transition-all duration-300">
-      <div className="absolute inset-0 bg-gradient-to-br from-green-500/0 to-green-500/0 group-hover:from-green-500/5 group-hover:to-green-500/5 transition-all duration-300" />
+    <div className="group relative overflow-hidden rounded-2xl bg-gradient-to-br from-zinc-950/70 to-black/70 border border-zinc-800/60 p-5 lg:p-6 backdrop-blur-xl hover:border-zinc-700/80 transition-all duration-300">
+      {/* Glow effect */}
+      <div className="absolute -top-40 -right-40 w-80 h-80 bg-green-500/10 rounded-full blur-3xl opacity-0 group-hover:opacity-20 transition-opacity duration-500" />
+      
+      <div className="absolute inset-0 bg-gradient-to-br from-green-500/0 via-transparent to-green-500/0 group-hover:from-green-500/5 group-hover:via-green-500/2 group-hover:to-green-500/5 transition-all duration-300" />
+      
       <div className="relative z-10">
-        <h3 className="text-lg font-bold text-white mb-6">
+        <h3 className="text-lg lg:text-xl font-bold text-white mb-6">
           Recent Campaigns
         </h3>
 
         <div className="overflow-x-auto">
           <table className="w-full">
             <thead>
-              <tr className="border-b border-zinc-800/50">
-                <th className="text-left py-3 px-4 text-sm font-semibold text-zinc-400">
+              <tr className="border-b border-zinc-800/40">
+                <th className="text-left py-3 px-4 text-xs lg:text-sm font-semibold text-zinc-400 uppercase tracking-wider">
                   Campaign Name
                 </th>
-                <th className="text-left py-3 px-4 text-sm font-semibold text-zinc-400">
+                <th className="text-left py-3 px-4 text-xs lg:text-sm font-semibold text-zinc-400 uppercase tracking-wider">
                   Status
                 </th>
-                <th className="text-right py-3 px-4 text-sm font-semibold text-zinc-400">
+                <th className="text-right py-3 px-4 text-xs lg:text-sm font-semibold text-zinc-400 uppercase tracking-wider">
                   ROAS
                 </th>
-                <th className="text-right py-3 px-4 text-sm font-semibold text-zinc-400">
+                <th className="text-right py-3 px-4 text-xs lg:text-sm font-semibold text-zinc-400 uppercase tracking-wider">
                   Spend
                 </th>
-                <th className="text-right py-3 px-4 text-sm font-semibold text-zinc-400">
+                <th className="text-right py-3 px-4 text-xs lg:text-sm font-semibold text-zinc-400 uppercase tracking-wider">
                   Purchases
                 </th>
               </tr>
@@ -73,7 +77,7 @@ export function RecentCampaigns() {
               {campaignsData.map((campaign, idx) => (
                 <tr
                   key={idx}
-                  className="border-b border-zinc-800/30 hover:bg-green-500/5 transition-colors duration-200"
+                  className="border-b border-zinc-800/30 hover:bg-green-500/5 transition-colors duration-200 text-xs lg:text-sm"
                 >
                   <td className="py-4 px-4 font-medium text-white">
                     {campaign.name}
@@ -82,15 +86,15 @@ export function RecentCampaigns() {
                     <div className="flex items-center gap-2">
                       {campaign.status === 'active' ? (
                         <>
-                          <span className="w-2 h-2 bg-green-500 rounded-full animate-pulse" />
-                          <span className="text-sm text-green-400 font-medium">
+                          <span className="w-2 h-2 bg-green-500 rounded-full animate-pulse shadow-[0_0_8px_rgba(34,197,94,0.6)]" />
+                          <span className="text-green-400 font-medium">
                             Active
                           </span>
                         </>
                       ) : (
                         <>
                           <span className="w-2 h-2 bg-zinc-600 rounded-full" />
-                          <span className="text-sm text-zinc-400 font-medium">
+                          <span className="text-zinc-400 font-medium">
                             Paused
                           </span>
                         </>
