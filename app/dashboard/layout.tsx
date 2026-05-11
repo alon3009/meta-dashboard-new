@@ -25,8 +25,14 @@ export default function DashboardLayout({
           {/* Top Navbar */}
           <DashboardNavbar />
 
-          {/* Page Content */}
-          <div className="p-4 sm:p-6 lg:p-8 space-y-6 lg:space-y-8">{children}</div>
+          {/* Page Content with unified responsive container */}
+          <div className="min-h-[calc(100vh-80px)]">
+            <div className="mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8 py-6 sm:py-8 lg:py-10">
+              <div className="space-y-6 lg:space-y-8 animate-in fade-in duration-500">
+                {children}
+              </div>
+            </div>
+          </div>
         </main>
       </div>
     </div>

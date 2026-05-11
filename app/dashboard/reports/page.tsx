@@ -40,9 +40,9 @@ export default function ReportsPage() {
       </PageHeader>
 
       {/* Report Cards */}
-      <div className="space-y-6">
-        <h3 className="text-xl font-bold text-white">Available Reports</h3>
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+      <div className="space-y-6 animate-in fade-in slide-in-from-bottom-4 duration-500 delay-75">
+        <h3 className="text-lg lg:text-xl font-bold text-white">Available Reports</h3>
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 lg:gap-6">
           {reports.map((report, idx) => {
             const Icon = report.icon;
             return (
@@ -87,8 +87,8 @@ export default function ReportsPage() {
       </div>
 
       {/* Scheduled Reports */}
-      <div className="space-y-4">
-        <h3 className="text-xl font-bold text-white">Scheduled Reports</h3>
+      <div className="space-y-4 animate-in fade-in slide-in-from-bottom-4 duration-500 delay-100">
+        <h3 className="text-lg lg:text-xl font-bold text-white">Scheduled Reports</h3>
         <Card>
           <div className="space-y-4">
             <div className="flex items-center justify-between pb-4 border-b border-zinc-800">
@@ -123,8 +123,8 @@ export default function ReportsPage() {
       </div>
 
       {/* ROAS Trend */}
-      <div className="space-y-4">
-        <h3 className="text-xl font-bold text-white">30-Day ROAS Trend</h3>
+      <div className="space-y-4 animate-in fade-in slide-in-from-bottom-4 duration-500 delay-150">
+        <h3 className="text-lg lg:text-xl font-bold text-white">30-Day ROAS Trend</h3>
         <Card>
           <div className="space-y-6">
             <div className="text-center space-y-2">

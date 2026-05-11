@@ -113,7 +113,7 @@ const alerts: {
       </PageHeader>
 
       {/* Filter Tabs */}
-      <div className="flex items-center gap-3 flex-wrap">
+      <div className="flex items-center gap-2 lg:gap-3 flex-wrap animate-in fade-in slide-in-from-bottom-4 duration-500 delay-75">
         {(['all', 'critical', 'warning', 'resolved'] as const).map((tab) => (
           <button
             key={tab}
@@ -133,7 +133,7 @@ const alerts: {
       </div>
 
       {/* Alert Summary */}
-      <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+      <div className="grid grid-cols-1 md:grid-cols-3 gap-4 lg:gap-6 animate-in fade-in slide-in-from-bottom-4 duration-500 delay-100">
         <Card>
           <div className="space-y-2">
             <p className="text-zinc-400 text-sm font-medium">Critical Alerts</p>
@@ -164,7 +164,7 @@ const alerts: {
       </div>
 
       {/* Alerts List */}
-      <div className="space-y-3">
+      <div className="space-y-3 animate-in fade-in slide-in-from-bottom-4 duration-500 delay-150">
         {filteredAlerts.map((alert) => {
           const config = severityConfig[alert.severity];
           const IconComponent = config.icon;

@@ -8,7 +8,7 @@ export function DashboardNavbar() {
   const [isProfileOpen, setIsProfileOpen] = useState(false);
 
   return (
-    <nav className="border-b border-zinc-800/50 bg-gradient-to-b from-zinc-950/60 to-black/40 backdrop-blur-xl sticky top-0 z-40">
+    <nav className="border-b border-zinc-800/50 bg-gradient-to-b from-zinc-950/60 to-black/40 backdrop-blur-xl sticky top-0 z-40 transition-all duration-200">
       <div className="px-4 lg:px-8 py-4 flex items-center justify-between gap-4">
         {/* Left - Title */}
         <div className="hidden sm:block">

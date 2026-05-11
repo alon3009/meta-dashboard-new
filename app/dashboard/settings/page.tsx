@@ -37,7 +37,7 @@ export default function SettingsPage() {
       />
 
       {/* Profile Settings */}
-      <Card>
+      <Card className="animate-in fade-in slide-in-from-bottom-4 duration-500 delay-75">
         <div className="space-y-6">
           <div className="flex items-center justify-between">
             <h3 className="text-lg font-bold text-white">Profile Settings</h3>
@@ -112,7 +112,7 @@ export default function SettingsPage() {
       </Card>
 
       {/* Meta Account Connection */}
-      <Card>
+      <Card className="animate-in fade-in slide-in-from-bottom-4 duration-500 delay-100">
         <div className="space-y-6">
           <div className="flex items-center justify-between">
             <h3 className="text-lg font-bold text-white">Meta Account Connection</h3>
@@ -157,7 +157,7 @@ export default function SettingsPage() {
       </Card>
 
       {/* Billing & Subscription */}
-      <Card>
+      <Card className="animate-in fade-in slide-in-from-bottom-4 duration-500 delay-150">
         <div className="space-y-6">
           <div className="flex items-center justify-between">
             <h3 className="text-lg font-bold text-white">Billing & Subscription</h3>
@@ -210,7 +210,7 @@ export default function SettingsPage() {
       </Card>
 
       {/* Notification Preferences */}
-      <Card>
+      <Card className="animate-in fade-in slide-in-from-bottom-4 duration-500 delay-200">
         <div className="space-y-6">
           <div className="flex items-center justify-between">
             <h3 className="text-lg font-bold text-white">Notification Preferences</h3>
@@ -260,7 +260,7 @@ export default function SettingsPage() {
       </Card>
 
       {/* API Integration */}
-      <Card>
+      <Card className="animate-in fade-in slide-in-from-bottom-4 duration-500 delay-250">
         <div className="space-y-6">
           <div className="flex items-center justify-between">
             <h3 className="text-lg font-bold text-white">API Integration</h3>

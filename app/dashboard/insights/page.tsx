@@ -53,9 +53,9 @@ export default function InsightsPage() {
       />
 
       {/* Optimization Opportunities */}
-      <div className="space-y-4">
-        <h3 className="text-xl font-bold text-white">Top Optimization Opportunities</h3>
-        <div className="grid grid-cols-1 gap-6">
+      <div className="space-y-6 animate-in fade-in slide-in-from-bottom-4 duration-500 delay-75">
+        <h3 className="text-lg lg:text-xl font-bold text-white">Top Optimization Opportunities</h3>
+        <div className="grid grid-cols-1 gap-4 lg:gap-6">
           {insights.map((insight, idx) => {
             const Icon = insight.icon;
             return (
@@ -118,9 +118,9 @@ export default function InsightsPage() {
       </div>
 
       {/* Audience Intelligence */}
-      <div className="space-y-4">
-        <h3 className="text-xl font-bold text-white">Audience Intelligence</h3>
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+      <div className="space-y-6 animate-in fade-in slide-in-from-bottom-4 duration-500 delay-100">
+        <h3 className="text-lg lg:text-xl font-bold text-white">Audience Intelligence</h3>
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-4 lg:gap-6">
           {[
             { label: 'Women 25-34', roas: '6.2x', spent: '$5,420' },
             { label: 'Men 30-45', roas: '4.1x', spent: '$3,890' },
